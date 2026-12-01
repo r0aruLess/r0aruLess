@@ -4,7 +4,7 @@
 
 I try to understand, analyse and breakdown problems I find hard into utilizable solutions.  
 
-Current interest relies towards Cybersecurity risk and compliance. I do data analysis and hard disk forensics.
+Current interest relies towards Cybersecurity risk and compliance. I also do data analysis and hard disk forensics.
 
 Additionally, I have done a couple of internships apart from my not-so-interesting university activities which involve 
 
