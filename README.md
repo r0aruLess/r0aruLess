@@ -1,8 +1,18 @@
 ## 👋 Hi there, I'm Arohi!
 
 🎓 **Integrated B.Tech.–M.Tech. in Computer Science Engineering (Cybersecurity)** @ National Forensic Sciences University, Delhi *(2022 – 2027)*  
-🛡️ Focusing on **IT Risk Management, GRC (Governance, Risk & Compliance), and AI Governance** for the financial sector.  
-🌏 Experience spanning **defence/government IT environments**, **digital forensics**, and **multicultural engineering teams (Japan)**.
+
+I try to understand, analyse and breakdown problems I find hard into utilizable solutions.  
+
+Current interest relies towards Cybersecurity risk and compliance. I do data analysis and hard disk forensics.
+
+Additionally, I have done a couple of internships apart from my not-so-interesting university activities which involve 
+
+1. Deep diving into incorporating my OSINT knowledge and building a Whatsapp database decryptor for the Police, 
+2. Playing with Data Scrapers in METI Internship at Japan 
+3. Building fullstack dashboards for DRDO
+
+I DEFINITELY love to keep my repos private (p.s. this is my alt account which i converted into main recently cuz i lost my previous github to a gnarly douchebag)
 
 ---
 
@@ -37,8 +47,11 @@
 
 ---
 
-### 🧭 Fun Fact
-I enjoy bridging the gap between **regulatory frameworks and real-world engineering**—comparing how high-security defense infrastructures (like **BDL** and **HAL**) and financial institutions operationalize risk and compliance.
+###  Fun Fact
+- I made most of my projects on an ancient intel i3 laptop and made it work (its a big achievement for me)
+- I have a really polarising personality 
+- Feeding cows make me cry
+
 
 ### 🛠️ Badges <br>
 [![Cisco Certified Network Associate](https://images.credly.com/size/220x220/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png)](https://www.credly.com/earner/earned/share/725c6e62-235c-4842-a72c-c209640d4529)
