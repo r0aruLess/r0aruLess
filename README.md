@@ -35,8 +35,11 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 
 **Backend, Data & Scripting**  
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/SQL_(MySQL)-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+
 ---
 ####  Highlights & Credentials
+
 -  **Top 50 out of 14,000 applicants** — METI AI/IT Internship Programme, Japan *(2025)*
 -  **Certifications:** ISO/IEC 27001:2022 Information Security Associate *(SkillFront)* | Introduction to Cybersecurity *(Cisco)* | ISC2 Certified in Cybersecurity (CC) *(In Progress)*
 -  **All India Rank 6** — National Forensic Aptitude Test, NFSU *(2022)*
@@ -60,12 +63,16 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=r0aruLess&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
-</div>
-
 ---
 
+### Commit & Activity Stats
 
+| Commit & Repo Stats | Contribution Streak |
+| :---: | :---: |
+| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=r0aruLess&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&include_all_commits=true) | ![GitHub Streak](https://streak-stats.demolab.com/?user=r0aruLess&theme=tokyonight&hide_border=true&background=00000000) |
 
+<br>
 
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=r0aruLess&theme=tokyo-night&hide_border=true&bg_color=00000000)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
