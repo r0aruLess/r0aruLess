@@ -72,6 +72,8 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=r0aruLess&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&include_all_commits=true) | ![GitHub Streak](https://streak-stats.demolab.com/?user=r0aruLess&theme=tokyonight&hide_border=true&background=00000000) |
 
 <br>
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=r0aruLess&theme=tokyo-night&hide_border=true&bg_color=00000000)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+  <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=r0aruLess&theme=tokyo-night&hide_border=true&bg_color=00000000" alt="Activity Graph" />
+</a>
 
 </div>
