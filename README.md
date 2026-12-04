@@ -50,20 +50,20 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 - I have a really polarising personality 
 - Feeding cows make me cry
 
-#### Badges <br>
-[![Cisco Certified Network Associate](https://images.credly.com/size/220x220/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png)](https://www.credly.com/earner/earned/share/725c6e62-235c-4842-a72c-c209640d4529)
-[![Cisco Ethical Hacker Badge](https://images.credly.com/size/680x680/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png)](https://www.credly.com/badges/0819d154-cff2-4bdc-b758-cca327e1b6b2)
+#### Badges
+<p>
+  <a href="https://www.credly.com/earner/earned/share/725c6e62-235c-4842-a72c-c209640d4529">
+    <img src="https://images.credly.com/size/220x220/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Cisco Certified Network Associate" width="110" />
+  </a>
+  <a href="https://www.credly.com/badges/0819d154-cff2-4bdc-b758-cca327e1b6b2">
+    <img src="https://images.credly.com/size/680x680/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Cisco Ethical Hacker Badge" width="110" />
+  </a>
+</p>
 
 #### Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/arohi-s/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roaworkmail@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/arohi-s/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roaworkmail@gmail.com)
 
 <div align="center">
-
-### GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=r0aruLess&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
-
----
 
 ### Commit & Activity Stats
 
@@ -72,9 +72,6 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=r0aruLess&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&include_all_commits=true) | ![GitHub Streak](https://streak-stats.demolab.com/?user=r0aruLess&theme=tokyonight&hide_border=true&background=00000000) |
 
 <br>
-<a href="https://github.com/r0aruLess">
-  <img src="https://ghchart.rshah.org/7aa2f7/r0aruLess" alt="r0aruLess's Github chart" />
-</a>
 
 <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
   <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=r0aruLess&theme=tokyo-night&hide_border=true&bg_color=00000000" alt="Activity Graph" />
