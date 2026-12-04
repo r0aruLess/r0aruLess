@@ -35,11 +35,8 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 
 **Backend, Data & Scripting**  
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/SQL_(MySQL)-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-
 ---
 ####  Highlights & Credentials
-
 -  **Top 50 out of 14,000 applicants** — METI AI/IT Internship Programme, Japan *(2025)*
 -  **Certifications:** ISO/IEC 27001:2022 Information Security Associate *(SkillFront)* | Introduction to Cybersecurity *(Cisco)* | ISC2 Certified in Cybersecurity (CC) *(In Progress)*
 -  **All India Rank 6** — National Forensic Aptitude Test, NFSU *(2022)*
@@ -57,13 +54,13 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 #### Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/arohi-s/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roaworkmail@gmail.com) 
 
-##### GitHub Trophies
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-trophies.vercel.app/?username=YOUR_USERNAME&theme=radical&no-frame=true&no-bg=true&margin-w=15&row=1&column=6" alt="Arohi's GitHub Trophies" />
-  </a>
-</p>
+### GitHub Trophies
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=r0aruLess&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
 
 ---
 
