@@ -73,8 +73,4 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 
 <br>
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=r0aruLess&theme=tokyo-night&hide_border=true&bg_color=00000000" alt="Activity Graph" />
-</a>
-
 </div>
