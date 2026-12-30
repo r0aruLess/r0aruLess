@@ -29,7 +29,7 @@ I DEFINITELY love to keep my repos private (p.s. this is my alt account which i 
 
 **Governance, Risk & Regulatory Frameworks**  
 `ISO/IEC 27001:2022` • `ISO/IEC 27005` • `ISO/IEC 42001`  • `NIST AI RMF 1.0` 
-Basics of `PCI-DSS v4.0` • `GDPR` • `DPDP Act` • `RBI Digital Lending Guidelines`
+Basics of  `PCI-DSS v4.0` • `GDPR` • `DPDP Act` • `RBI Digital Lending Guidelines`
 
 **Security & Forensics Tools**  
 ![Nessus](https://img.shields.io/badge/Nessus-00A5B5?style=for-the-badge&logo=tenable&logoColor=white) ![PRTG](https://img.shields.io/badge/PRTG_Network_Monitor-002654?style=for-the-badge&logo=paessler&logoColor=white) ![Sophos](https://img.shields.io/badge/Sophos_Firewall-005BC8?style=for-the-badge&logo=sophos&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-2E4053?style=for-the-badge&logo=kali-linux&logoColor=white) ![Maltego](https://img.shields.io/badge/Maltego-1A1A1A?style=for-the-badge&logo=shield&logoColor=white) ![IAM / RBAC](https://img.shields.io/badge/IAM_%2F_RBAC-4B0082?style=for-the-badge&logo=okta&logoColor=white)
